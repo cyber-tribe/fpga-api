@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+cost-guard.py
+cost-guard-state.json
+server.json
